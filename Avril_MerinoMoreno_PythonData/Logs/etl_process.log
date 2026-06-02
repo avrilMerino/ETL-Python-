@@ -1,0 +1,24 @@
+2026-04-30 13:29:58,010 - INFO - Prueba log- todo funcionando
+2026-04-30 13:29:58,651 - INFO - Conexión con la base de datos hecha. Obtengo 23 filas
+2026-04-30 13:29:58,652 - INFO - Inicio de la Fase 2: Extracción e Integración
+2026-04-30 13:29:58,654 - INFO - Hay 4 archivos de Inputs para procesar
+2026-04-30 13:29:58,654 - INFO - Extrayendo el fichero c:\Users\em2026009007\Desktop\Avril_MerinoMoreno_PythonData\Inputs\2025-01-01.csv
+2026-04-30 13:29:58,665 - INFO - Fichero 2025-01-01.csv leido y filas: 81
+2026-04-30 13:29:58,666 - INFO - Extrayendo el fichero c:\Users\em2026009007\Desktop\Avril_MerinoMoreno_PythonData\Inputs\2025-02-01.csv
+2026-04-30 13:29:58,675 - INFO - Fichero 2025-02-01.csv leido y filas: 86
+2026-04-30 13:29:58,676 - INFO - Extrayendo el fichero c:\Users\em2026009007\Desktop\Avril_MerinoMoreno_PythonData\Inputs\2025-03-01.csv
+2026-04-30 13:29:58,689 - INFO - Fichero 2025-03-01.csv leido y filas: 74
+2026-04-30 13:29:58,689 - INFO - Extrayendo el fichero c:\Users\em2026009007\Desktop\Avril_MerinoMoreno_PythonData\Inputs\2025-04-01.csv
+2026-04-30 13:29:58,694 - INFO - Fichero 2025-04-01.csv leido y filas: 71
+2026-04-30 13:29:58,695 - INFO - Todo correcto: ventas totales: 312 filas. Catálogo: 23 filas
+2026-04-30 13:29:58,695 - INFO - Inicio de la Fase 3: Transformación y Limpieza
+2026-04-30 13:29:58,720 - INFO - Fase 3 realizada sin fallos => Válidos: 163 | Inválidos: 149
+2026-04-30 13:29:58,720 - INFO - Inicio de la Fase 4: Ingeniería Relacional
+2026-04-30 13:29:58,723 - WARNING - Se han detectado 122 ventas con productos no existentes en el mastro
+2026-04-30 13:29:58,724 - INFO - Fase 4 realizada sin fallos, con 163 filas tras wl cruce
+2026-04-30 13:29:58,724 - INFO - Inicio de la Fase 5: Agrupación Analítica
+2026-04-30 13:29:58,729 - INFO - Fase 5 realizada sin fallos, con 57 filas generadas
+2026-04-30 13:29:58,729 - INFO - Inicio de la Fase 6: Carga y Exportación
+2026-04-30 13:29:58,776 - INFO - Archivos CSV exportados correctamente a la carpeta Resultados
+2026-04-30 13:30:00,566 - INFO - Carga de los datos en SQL Server terminada con éxito
+2026-04-30 13:30:00,566 - INFO - ETL TERMINADA
